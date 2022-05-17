@@ -1,2 +1,2 @@
 # otra
-[enlace](http://example.com/ "Необязательный заголовок ссылки")
+[enlace](https://github.com/atomatcat/DontsovaVictoria.wiki.git)
