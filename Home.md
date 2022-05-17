@@ -1,2 +1,4 @@
 # Welcome to the DontsovaVictoria wiki!
-# Instalación
+
+
+[Instalación](https://github.com/atomatcat/DontsovaVictoria/wiki/otra)
