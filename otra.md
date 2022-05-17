@@ -1,2 +1,2 @@
 # otra
-[enlace](https://github.com/atomatcat/DontsovaVictoria.wiki.git)
+[enlace](https://github.com/atomatcat/DontsovaVictoria/wiki/Home)
